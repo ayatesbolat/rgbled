@@ -36,7 +36,7 @@ A compact 2-layer PCB for controlling a **12V non-addressable RGB LED strip** us
 | :--- | :--- | :--- |
 | `GPIO2` | Blue (B) | Low-side MOSFET gate |
 | `GPIO3` | Red (R) | Low-side MOSFET gate |
-| `GPIO4` | Green (G) | Low-side MOSFET gate |
+| `GPIO10` | Green (G) | Low-side MOSFET gate |
 
 ---
 
@@ -61,7 +61,7 @@ Parts list for manual assembly:
 
 *Firmware is not yet implemented.*  
 Planned features:
-- High-frequency hardware PWM on `GPIO2`, `GPIO3`, and `GPIO4` for flicker-free dimming
+- High-frequency hardware PWM on `GPIO2`, `GPIO3`, and `GPIO10` for flicker-free dimming
 - Gamma correction for smooth color transitions
 - Wireless control interface over Wi-Fi / ESP-NOW
 
